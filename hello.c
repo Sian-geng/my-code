@@ -6,3 +6,4 @@ int main() {
     printf("I will live a normal life.\n");
     return 0;
 }
+my first git upload
